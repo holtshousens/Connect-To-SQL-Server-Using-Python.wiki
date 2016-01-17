@@ -1,4 +1,4 @@
-ConnectToSQLServer
+Connect-To-SQL-Server-Using-Python
 
 Note that to run the code you would need to:
 
